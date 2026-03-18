@@ -1,0 +1,483 @@
+2026-02-08 22:50:26,476 - __mp_main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-08 22:50:26,904 - __mp_main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-08 22:50:26,909 - __mp_main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-08 22:50:27,263 - main_integrated - INFO - ✅ AI Processor module loaded successfully
+2026-02-08 22:50:27,263 - main_integrated - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-08 22:50:27,267 - main_integrated - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-08 22:50:27,294 - main_integrated - INFO - 🔄 Initializing system components...
+2026-02-08 22:50:27,295 - main_integrated - INFO - ✅ WebSocket Manager initialized
+2026-02-08 22:50:27,296 - main_integrated - INFO - ✅ AI Processor initialized
+2026-02-08 22:50:30,368 - main_integrated - INFO - ✅ Firebase connected successfully
+2026-02-08 22:50:30,368 - main_integrated - INFO - ✅ AI <-> Firebase connection established
+2026-02-08 22:50:30,368 - main_integrated - INFO - 🔄 Starting background tasks...
+2026-02-08 22:50:30,381 - main_integrated - INFO - ✅ System initialization complete!
+2026-02-08 22:50:30,381 - main_integrated - INFO - 📊 System status: {
+  "ai_processor": "active",
+  "firebase": "connected",
+  "websocket": "active",
+  "sensor_count": 0,
+  "startup_time": "2026-02-08T22:50:30.381228"
+}
+2026-02-08 22:50:30,411 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-08 22:50:31,918 - main_integrated - INFO - 📤 GET /health - 200 (1.507s)
+2026-02-08 22:50:51,499 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-08 22:50:52,711 - main_integrated - INFO - 📤 GET /health - 200 (1.212s)
+2026-02-08 22:50:54,337 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-08 22:50:55,575 - main_integrated - INFO - 📤 GET /health - 200 (1.237s)
+2026-02-08 22:50:55,597 - main_integrated - INFO - 📥 GET /sensors from 127.0.0.1
+2026-02-08 22:50:55,600 - main_integrated - INFO - 📤 GET /sensors - 200 (0.003s)
+2026-02-08 22:50:57,670 - main_integrated - INFO - 📥 GET /connection/test from 127.0.0.1
+2026-02-08 22:50:59,254 - main_integrated - INFO - 📤 GET /connection/test - 200 (1.584s)
+2026-02-08 22:51:09,284 - main_integrated - INFO - 📥 GET /sensors from 127.0.0.1
+2026-02-08 22:51:09,286 - main_integrated - INFO - 📤 GET /sensors - 200 (0.002s)
+2026-02-08 22:51:27,670 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-08 22:51:29,258 - main_integrated - INFO - 📤 GET /health - 200 (1.588s)
+2026-02-08 22:51:51,102 - main_integrated - INFO - 🔄 Shutting down system...
+2026-02-08 22:51:51,107 - main_integrated - INFO - 💾 Saving system state...
+2026-02-08 22:51:51,111 - main_integrated - INFO - 👋 System shutdown complete
+2026-02-08 23:00:13,586 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-08 23:00:14,825 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-08 23:00:14,829 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-08 23:00:57,905 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-08 23:00:58,323 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-08 23:00:58,326 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-11 09:16:48,585 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-11 09:16:49,865 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-11 09:16:49,868 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-11 09:17:04,626 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-11 09:17:04,808 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-11 09:17:04,811 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-11 09:25:38,361 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-11 09:25:38,953 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-11 09:25:38,955 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-11 09:25:46,462 - __mp_main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-11 09:25:46,590 - __mp_main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-11 09:25:46,593 - __mp_main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-11 09:25:46,716 - main_integrated - INFO - ✅ AI Processor module loaded successfully
+2026-02-11 09:25:46,717 - main_integrated - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-11 09:25:46,718 - main_integrated - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-11 09:25:46,731 - main_integrated - INFO - 🔄 Initializing system components...
+2026-02-11 09:25:46,732 - main_integrated - INFO - ✅ WebSocket Manager initialized
+2026-02-11 09:25:46,733 - main_integrated - INFO - ✅ AI Processor initialized
+2026-02-11 09:25:48,319 - main_integrated - INFO - ✅ Firebase connected successfully
+2026-02-11 09:25:48,320 - main_integrated - INFO - ✅ AI <-> Firebase connection established
+2026-02-11 09:25:48,321 - main_integrated - INFO - 🔄 Starting background tasks...
+2026-02-11 09:25:48,325 - main_integrated - INFO - ✅ System initialization complete!
+2026-02-11 09:25:48,325 - main_integrated - INFO - 📊 System status: {
+  "ai_processor": "active",
+  "firebase": "connected",
+  "websocket": "active",
+  "sensor_count": 0,
+  "startup_time": "2026-02-11T09:25:48.325195"
+}
+2026-02-11 09:25:57,266 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:25:58,376 - main_integrated - INFO - 📤 GET /health - 200 (1.111s)
+2026-02-11 09:26:49,513 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:26:50,141 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-11 09:26:50,447 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-11 09:26:50,449 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-11 09:26:50,648 - main_integrated - INFO - 📤 GET /health - 200 (1.136s)
+2026-02-11 09:27:01,836 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:27:02,951 - main_integrated - INFO - 📤 GET /health - 200 (1.114s)
+2026-02-11 09:27:35,574 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:27:36,673 - main_integrated - INFO - 📤 GET /health - 200 (1.099s)
+2026-02-11 09:27:50,677 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:27:51,771 - main_integrated - INFO - 📤 GET /health - 200 (1.094s)
+2026-02-11 09:27:53,879 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:27:55,025 - main_integrated - INFO - 📤 GET /health - 200 (1.146s)
+2026-02-11 09:27:57,170 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:27:58,266 - main_integrated - INFO - 📤 GET /health - 200 (1.096s)
+2026-02-11 09:28:00,378 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:01,487 - main_integrated - INFO - 📤 GET /health - 200 (1.109s)
+2026-02-11 09:28:03,576 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:04,679 - main_integrated - INFO - 📤 GET /health - 200 (1.103s)
+2026-02-11 09:28:06,767 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:07,876 - main_integrated - INFO - 📤 GET /health - 200 (1.109s)
+2026-02-11 09:28:08,762 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:09,870 - main_integrated - INFO - 📤 GET /health - 200 (1.109s)
+2026-02-11 09:28:09,998 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:11,088 - main_integrated - INFO - 📤 GET /health - 200 (1.090s)
+2026-02-11 09:28:13,220 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:14,325 - main_integrated - INFO - 📤 GET /health - 200 (1.105s)
+2026-02-11 09:28:16,408 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:17,516 - main_integrated - INFO - 📤 GET /health - 200 (1.108s)
+2026-02-11 09:28:19,831 - main_integrated - INFO - 📥 GET /sensors from 127.0.0.1
+2026-02-11 09:28:19,833 - main_integrated - INFO - 📤 GET /sensors - 200 (0.002s)
+2026-02-11 09:28:41,951 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:28:43,051 - main_integrated - INFO - 📤 GET /health - 200 (1.099s)
+2026-02-11 09:28:43,055 - main_integrated - INFO - 📥 GET /sensors from 127.0.0.1
+2026-02-11 09:28:43,060 - main_integrated - INFO - 📤 GET /sensors - 200 (0.005s)
+2026-02-11 09:29:08,390 - main_integrated - INFO - 📥 GET /sensors from 127.0.0.1
+2026-02-11 09:29:08,394 - main_integrated - INFO - 📤 GET /sensors - 200 (0.004s)
+2026-02-11 09:29:15,121 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:29:16,215 - main_integrated - INFO - 📤 GET /health - 200 (1.094s)
+2026-02-11 09:29:16,610 - main_integrated - INFO - 📥 GET /sensors from 127.0.0.1
+2026-02-11 09:29:16,612 - main_integrated - INFO - 📤 GET /sensors - 200 (0.003s)
+2026-02-11 09:29:48,287 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:29:50,174 - main_integrated - INFO - 📤 GET /health - 200 (1.886s)
+2026-02-11 09:30:06,485 - main_integrated - INFO - 📥 GET /sensors from 127.0.0.1
+2026-02-11 09:30:06,488 - main_integrated - INFO - 📤 GET /sensors - 200 (0.004s)
+2026-02-11 09:30:22,265 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:30:23,374 - main_integrated - INFO - 📤 GET /health - 200 (1.108s)
+2026-02-11 09:30:55,515 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:30:56,638 - main_integrated - INFO - 📤 GET /health - 200 (1.123s)
+2026-02-11 09:31:28,765 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:31:29,920 - main_integrated - INFO - 📤 GET /health - 200 (1.156s)
+2026-02-11 09:32:02,011 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:32:03,109 - main_integrated - INFO - 📤 GET /health - 200 (1.099s)
+2026-02-11 09:32:35,193 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:32:36,293 - main_integrated - INFO - 📤 GET /health - 200 (1.100s)
+2026-02-11 09:33:08,392 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:33:09,495 - main_integrated - INFO - 📤 GET /health - 200 (1.102s)
+2026-02-11 09:33:41,583 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:33:42,713 - main_integrated - INFO - 📤 GET /health - 200 (1.129s)
+2026-02-11 09:34:14,829 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:34:15,937 - main_integrated - INFO - 📤 GET /health - 200 (1.109s)
+2026-02-11 09:34:48,805 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:34:49,920 - main_integrated - INFO - 📤 GET /health - 200 (1.115s)
+2026-02-11 09:35:25,008 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-11 09:35:26,103 - main_integrated - INFO - 📤 GET /health - 200 (1.095s)
+2026-02-19 09:29:20,308 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 09:29:20,972 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 09:29:21,435 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 09:29:21,435 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 09:29:21,439 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 09:29:21,439 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 09:29:36,990 - __mp_main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 09:29:37,180 - __mp_main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 09:29:37,183 - __mp_main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 09:29:37,465 - main_integrated - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 09:29:37,466 - main_integrated - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 09:29:37,468 - main_integrated - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 09:29:37,498 - main_integrated - INFO - 🔄 Initializing system components...
+2026-02-19 09:29:37,499 - main_integrated - INFO - ✅ WebSocket Manager initialized
+2026-02-19 09:29:37,500 - main_integrated - INFO - ✅ AI Processor initialized
+2026-02-19 09:29:39,864 - main_integrated - INFO - ✅ Firebase connected successfully
+2026-02-19 09:29:39,865 - main_integrated - INFO - ✅ AI <-> Firebase connection established
+2026-02-19 09:29:39,868 - main_integrated - INFO - 🔄 Starting background tasks...
+2026-02-19 09:29:39,873 - main_integrated - INFO - ✅ System initialization complete!
+2026-02-19 09:29:39,874 - main_integrated - INFO - 📊 System status: {
+  "ai_processor": "active",
+  "firebase": "connected",
+  "websocket": "active",
+  "sensor_count": 0,
+  "startup_time": "2026-02-19T09:29:39.873563"
+}
+2026-02-19 09:29:40,280 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:29:41,505 - main_integrated - INFO - 📤 GET /health - 200 (1.225s)
+2026-02-19 09:29:53,082 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:29:54,305 - main_integrated - INFO - 📤 GET /health - 200 (1.222s)
+2026-02-19 09:30:29,396 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:30:30,660 - main_integrated - INFO - 📤 GET /health - 200 (1.264s)
+2026-02-19 09:31:02,728 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:31:03,961 - main_integrated - INFO - 📤 GET /health - 200 (1.233s)
+2026-02-19 09:31:36,033 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:31:37,315 - main_integrated - INFO - 📤 GET /health - 200 (1.282s)
+2026-02-19 09:32:09,390 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:32:10,702 - main_integrated - INFO - 📤 GET /health - 200 (1.312s)
+2026-02-19 09:32:42,779 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:32:43,977 - main_integrated - INFO - 📤 GET /health - 200 (1.198s)
+2026-02-19 09:33:16,087 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:33:17,370 - main_integrated - INFO - 📤 GET /health - 200 (1.283s)
+2026-02-19 09:33:49,428 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:33:50,641 - main_integrated - INFO - 📤 GET /health - 200 (1.214s)
+2026-02-19 09:34:22,751 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:34:24,023 - main_integrated - INFO - 📤 GET /health - 200 (1.272s)
+2026-02-19 09:34:56,110 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:34:57,381 - main_integrated - INFO - 📤 GET /health - 200 (1.271s)
+2026-02-19 09:35:29,494 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:35:30,687 - main_integrated - INFO - 📤 GET /health - 200 (1.193s)
+2026-02-19 09:36:02,776 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:36:04,007 - main_integrated - INFO - 📤 GET /health - 200 (1.231s)
+2026-02-19 09:36:36,102 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:36:37,348 - main_integrated - INFO - 📤 GET /health - 200 (1.246s)
+2026-02-19 09:37:09,452 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:37:10,755 - main_integrated - INFO - 📤 GET /health - 200 (1.303s)
+2026-02-19 09:37:42,872 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:37:44,104 - main_integrated - INFO - 📤 GET /health - 200 (1.231s)
+2026-02-19 09:38:16,180 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:38:17,598 - main_integrated - INFO - 📤 GET /health - 200 (1.418s)
+2026-02-19 09:38:49,670 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:38:50,878 - main_integrated - INFO - 📤 GET /health - 200 (1.207s)
+2026-02-19 09:39:22,979 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:39:24,260 - main_integrated - INFO - 📤 GET /health - 200 (1.281s)
+2026-02-19 09:39:56,344 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:39:57,642 - main_integrated - INFO - 📤 GET /health - 200 (1.299s)
+2026-02-19 09:40:29,747 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:40:30,878 - main_integrated - INFO - 📤 GET /health - 200 (1.131s)
+2026-02-19 09:41:02,964 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:41:04,410 - main_integrated - INFO - 📤 GET /health - 200 (1.446s)
+2026-02-19 09:41:36,483 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:41:37,796 - main_integrated - INFO - 📤 GET /health - 200 (1.313s)
+2026-02-19 09:42:09,879 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:42:11,141 - main_integrated - INFO - 📤 GET /health - 200 (1.262s)
+2026-02-19 09:42:43,211 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:42:44,390 - main_integrated - INFO - 📤 GET /health - 200 (1.180s)
+2026-02-19 09:43:16,489 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:43:17,733 - main_integrated - INFO - 📤 GET /health - 200 (1.243s)
+2026-02-19 09:43:49,850 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:43:51,114 - main_integrated - INFO - 📤 GET /health - 200 (1.265s)
+2026-02-19 09:44:23,199 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:44:24,498 - main_integrated - INFO - 📤 GET /health - 200 (1.299s)
+2026-02-19 09:44:56,587 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:44:57,879 - main_integrated - INFO - 📤 GET /health - 200 (1.292s)
+2026-02-19 09:45:29,963 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:45:31,110 - main_integrated - INFO - 📤 GET /health - 200 (1.147s)
+2026-02-19 09:46:03,248 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:46:04,541 - main_integrated - INFO - 📤 GET /health - 200 (1.293s)
+2026-02-19 09:46:37,132 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:46:38,309 - main_integrated - INFO - 📤 GET /health - 200 (1.178s)
+2026-02-19 09:47:11,512 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:47:12,822 - main_integrated - INFO - 📤 GET /health - 200 (1.310s)
+2026-02-19 09:47:45,172 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:47:46,404 - main_integrated - INFO - 📤 GET /health - 200 (1.232s)
+2026-02-19 09:48:18,533 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:48:19,895 - main_integrated - INFO - 📤 GET /health - 200 (1.362s)
+2026-02-19 09:48:51,974 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:48:53,295 - main_integrated - INFO - 📤 GET /health - 200 (1.321s)
+2026-02-19 09:49:25,360 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:49:26,576 - main_integrated - INFO - 📤 GET /health - 200 (1.216s)
+2026-02-19 09:49:58,645 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:49:59,858 - main_integrated - INFO - 📤 GET /health - 200 (1.213s)
+2026-02-19 09:50:31,950 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:50:33,238 - main_integrated - INFO - 📤 GET /health - 200 (1.288s)
+2026-02-19 09:51:05,347 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:51:06,545 - main_integrated - INFO - 📤 GET /health - 200 (1.198s)
+2026-02-19 09:51:38,603 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:51:39,899 - main_integrated - INFO - 📤 GET /health - 200 (1.296s)
+2026-02-19 09:52:11,950 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:52:13,180 - main_integrated - INFO - 📤 GET /health - 200 (1.230s)
+2026-02-19 09:52:45,293 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:52:46,451 - main_integrated - INFO - 📤 GET /health - 200 (1.159s)
+2026-02-19 09:53:18,513 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:53:19,657 - main_integrated - INFO - 📤 GET /health - 200 (1.143s)
+2026-02-19 09:53:51,781 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:53:52,914 - main_integrated - INFO - 📤 GET /health - 200 (1.132s)
+2026-02-19 09:54:25,018 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:54:26,147 - main_integrated - INFO - 📤 GET /health - 200 (1.129s)
+2026-02-19 09:54:58,223 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:54:59,377 - main_integrated - INFO - 📤 GET /health - 200 (1.154s)
+2026-02-19 09:55:31,462 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:55:32,599 - main_integrated - INFO - 📤 GET /health - 200 (1.137s)
+2026-02-19 09:56:04,680 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:56:05,943 - main_integrated - INFO - 📤 GET /health - 200 (1.264s)
+2026-02-19 09:56:38,045 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:56:39,194 - main_integrated - INFO - 📤 GET /health - 200 (1.149s)
+2026-02-19 09:57:11,329 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:57:12,463 - main_integrated - INFO - 📤 GET /health - 200 (1.135s)
+2026-02-19 09:57:44,639 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:57:45,885 - main_integrated - INFO - 📤 GET /health - 200 (1.246s)
+2026-02-19 09:58:17,959 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:58:19,145 - main_integrated - INFO - 📤 GET /health - 200 (1.186s)
+2026-02-19 09:58:51,236 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:58:52,342 - main_integrated - INFO - 📤 GET /health - 200 (1.107s)
+2026-02-19 09:59:24,441 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:59:25,582 - main_integrated - INFO - 📤 GET /health - 200 (1.141s)
+2026-02-19 09:59:57,701 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 09:59:58,836 - main_integrated - INFO - 📤 GET /health - 200 (1.135s)
+2026-02-19 10:00:31,024 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:00:32,306 - main_integrated - INFO - 📤 GET /health - 200 (1.283s)
+2026-02-19 10:01:04,380 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:01:05,661 - main_integrated - INFO - 📤 GET /health - 200 (1.282s)
+2026-02-19 10:01:36,858 - main_integrated - INFO - 🔄 Shutting down system...
+2026-02-19 10:01:36,859 - main_integrated - INFO - 💾 Saving system state...
+2026-02-19 10:01:36,860 - main_integrated - INFO - 👋 System shutdown complete
+2026-02-19 10:02:29,890 - __main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 10:02:31,241 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 10:02:31,241 - __main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 10:02:31,244 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 10:02:31,244 - __main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 10:02:47,318 - __mp_main__ - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 10:02:47,909 - __mp_main__ - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 10:02:47,913 - __mp_main__ - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 10:02:48,236 - main_integrated - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 10:02:48,237 - main_integrated - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 10:02:48,238 - main_integrated - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 10:02:48,308 - main_integrated - INFO - 🔄 Initializing system components...
+2026-02-19 10:02:48,329 - main_integrated - INFO - ✅ WebSocket Manager initialized
+2026-02-19 10:02:48,332 - main_integrated - INFO - ✅ AI Processor initialized
+2026-02-19 10:02:52,947 - main_integrated - INFO - ✅ Firebase connected successfully
+2026-02-19 10:02:52,948 - main_integrated - INFO - ✅ AI <-> Firebase connection established
+2026-02-19 10:02:52,952 - main_integrated - INFO - 🔄 Starting background tasks...
+2026-02-19 10:02:52,957 - main_integrated - INFO - ✅ System initialization complete!
+2026-02-19 10:02:52,958 - main_integrated - INFO - 📊 System status: {
+  "ai_processor": "active",
+  "firebase": "connected",
+  "websocket": "active",
+  "sensor_count": 0,
+  "startup_time": "2026-02-19T10:02:52.957349"
+}
+2026-02-19 10:02:56,055 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:02:57,248 - main_integrated - INFO - 📤 GET /health - 200 (1.193s)
+2026-02-19 10:03:08,350 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:03:09,566 - main_integrated - INFO - 📤 GET /health - 200 (1.217s)
+2026-02-19 10:03:41,654 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:03:42,920 - main_integrated - INFO - 📤 GET /health - 200 (1.266s)
+2026-02-19 10:03:48,004 - main_integrated - INFO - 📥 GET / from 127.0.0.1
+2026-02-19 10:03:48,006 - main_integrated - INFO - 📤 GET / - 200 (0.002s)
+2026-02-19 10:03:48,100 - main_integrated - INFO - 📥 GET /favicon.ico from 127.0.0.1
+2026-02-19 10:03:48,102 - main_integrated - INFO - 📤 GET /favicon.ico - 404 (0.002s)
+2026-02-19 10:04:15,909 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:04:17,130 - main_integrated - INFO - 📤 GET /health - 200 (1.221s)
+2026-02-19 10:04:49,230 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:04:50,430 - main_integrated - INFO - 📤 GET /health - 200 (1.199s)
+2026-02-19 10:04:50,537 - main_integrated - INFO - 🔄 Shutting down system...
+2026-02-19 10:04:50,538 - main_integrated - INFO - 💾 Saving system state...
+2026-02-19 10:04:50,538 - main_integrated - INFO - 👋 System shutdown complete
+2026-02-19 10:05:02,426 - __mp_main__ - ERROR - ❌ Critical import error: no running event loop
+2026-02-19 10:05:02,840 - main_integrated - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 10:05:03,139 - main_integrated - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 10:05:03,144 - main_integrated - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 10:05:03,206 - main_integrated - INFO - 🔄 Initializing system components...
+2026-02-19 10:05:03,207 - main_integrated - INFO - ✅ WebSocket Manager initialized
+2026-02-19 10:05:03,209 - main_integrated - INFO - ✅ AI Processor initialized
+2026-02-19 10:05:07,633 - main_integrated - INFO - ✅ Firebase connected successfully
+2026-02-19 10:05:07,634 - main_integrated - INFO - ✅ AI <-> Firebase connection established
+2026-02-19 10:05:07,639 - main_integrated - INFO - 🔄 Starting background tasks...
+2026-02-19 10:05:07,643 - main_integrated - INFO - ✅ System initialization complete!
+2026-02-19 10:05:07,645 - main_integrated - INFO - 📊 System status: {
+  "ai_processor": "active",
+  "firebase": "connected",
+  "websocket": "active",
+  "sensor_count": 0,
+  "startup_time": "2026-02-19T10:05:07.643098"
+}
+2026-02-19 10:05:22,552 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:05:23,766 - main_integrated - INFO - 📤 GET /health - 200 (1.213s)
+2026-02-19 10:05:55,874 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:05:57,194 - main_integrated - INFO - 📤 GET /health - 200 (1.321s)
+2026-02-19 10:06:29,283 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:06:30,656 - main_integrated - INFO - 📤 GET /health - 200 (1.373s)
+2026-02-19 10:07:02,753 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:07:03,962 - main_integrated - INFO - 📤 GET /health - 200 (1.209s)
+2026-02-19 10:07:37,054 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:07:38,223 - main_integrated - INFO - 📤 GET /health - 200 (1.170s)
+2026-02-19 10:08:10,368 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:08:11,752 - main_integrated - INFO - 📤 GET /health - 200 (1.384s)
+2026-02-19 10:08:43,846 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:08:45,131 - main_integrated - INFO - 📤 GET /health - 200 (1.286s)
+2026-02-19 10:09:17,243 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:09:18,513 - main_integrated - INFO - 📤 GET /health - 200 (1.271s)
+2026-02-19 10:09:50,604 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:09:51,877 - main_integrated - INFO - 📤 GET /health - 200 (1.274s)
+2026-02-19 10:10:23,953 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:10:25,174 - main_integrated - INFO - 📤 GET /health - 200 (1.221s)
+2026-02-19 10:10:57,245 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:10:58,560 - main_integrated - INFO - 📤 GET /health - 200 (1.315s)
+2026-02-19 10:11:30,670 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:11:31,939 - main_integrated - INFO - 📤 GET /health - 200 (1.270s)
+2026-02-19 10:11:32,160 - main_integrated - INFO - 🔄 Shutting down system...
+2026-02-19 10:11:32,161 - main_integrated - INFO - 💾 Saving system state...
+2026-02-19 10:11:32,161 - main_integrated - INFO - 👋 System shutdown complete
+2026-02-19 10:13:36,724 - __mp_main__ - ERROR - ❌ Critical import error: no running event loop
+2026-02-19 10:13:36,975 - main_integrated - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 10:13:37,314 - main_integrated - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 10:13:37,317 - main_integrated - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 10:13:37,354 - main_integrated - INFO - 🔄 Initializing system components...
+2026-02-19 10:13:37,355 - main_integrated - INFO - ✅ WebSocket Manager initialized
+2026-02-19 10:13:37,356 - main_integrated - INFO - ✅ AI Processor initialized
+2026-02-19 10:13:40,043 - main_integrated - INFO - ✅ Firebase connected successfully
+2026-02-19 10:13:40,044 - main_integrated - INFO - ✅ AI <-> Firebase connection established
+2026-02-19 10:13:40,048 - main_integrated - INFO - 🔄 Starting background tasks...
+2026-02-19 10:13:40,053 - main_integrated - INFO - ✅ System initialization complete!
+2026-02-19 10:13:40,055 - main_integrated - INFO - 📊 System status: {
+  "ai_processor": "active",
+  "firebase": "connected",
+  "websocket": "active",
+  "sensor_count": 0,
+  "startup_time": "2026-02-19T10:13:40.053511"
+}
+2026-02-19 10:13:40,115 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:13:40,117 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:13:40,127 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:13:43,850 - main_integrated - INFO - 📤 GET /health - 200 (3.735s)
+2026-02-19 10:13:43,857 - main_integrated - INFO - 📤 GET /health - 200 (3.740s)
+2026-02-19 10:13:43,886 - main_integrated - INFO - 📤 GET /health - 200 (3.758s)
+2026-02-19 10:13:49,365 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:13:50,592 - main_integrated - INFO - 📤 GET /health - 200 (1.226s)
+2026-02-19 10:14:22,673 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:14:23,947 - main_integrated - INFO - 📤 GET /health - 200 (1.275s)
+2026-02-19 10:14:24,918 - main_integrated - INFO - 🔄 Shutting down system...
+2026-02-19 10:14:24,921 - main_integrated - INFO - 💾 Saving system state...
+2026-02-19 10:14:24,926 - main_integrated - INFO - 👋 System shutdown complete
+2026-02-19 10:14:34,588 - __mp_main__ - ERROR - ❌ Critical import error: no running event loop
+2026-02-19 10:14:34,925 - main_integrated - INFO - ✅ AI Processor module loaded successfully
+2026-02-19 10:14:35,284 - main_integrated - INFO - ✅ Firebase Manager module loaded successfully
+2026-02-19 10:14:35,287 - main_integrated - INFO - ✅ WebSocket Manager module loaded successfully
+2026-02-19 10:14:35,312 - main_integrated - INFO - 🔄 Initializing system components...
+2026-02-19 10:14:35,313 - main_integrated - INFO - ✅ WebSocket Manager initialized
+2026-02-19 10:14:35,314 - main_integrated - INFO - ✅ AI Processor initialized
+2026-02-19 10:14:38,204 - main_integrated - INFO - ✅ Firebase connected successfully
+2026-02-19 10:14:38,206 - main_integrated - INFO - ✅ AI <-> Firebase connection established
+2026-02-19 10:14:38,210 - main_integrated - INFO - 🔄 Starting background tasks...
+2026-02-19 10:14:38,215 - main_integrated - INFO - 🔄 Starting AI background training...
+2026-02-19 10:14:38,217 - main_integrated - INFO - ✅ AI background training started
+2026-02-19 10:14:38,218 - main_integrated - INFO - ✅ System initialization complete!
+2026-02-19 10:14:38,220 - main_integrated - INFO - 📊 System status: {
+  "ai_processor": "active",
+  "firebase": "connected",
+  "websocket": "active",
+  "sensor_count": 0,
+  "startup_time": "2026-02-19T10:14:38.218295"
+}
+2026-02-19 10:14:56,083 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:14:57,361 - main_integrated - INFO - 📤 GET /health - 200 (1.277s)
+2026-02-19 10:15:29,471 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:15:30,593 - main_integrated - INFO - 📤 GET /health - 200 (1.122s)
+2026-02-19 10:16:02,675 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:16:03,817 - main_integrated - INFO - 📤 GET /health - 200 (1.142s)
+2026-02-19 10:16:35,938 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:16:37,136 - main_integrated - INFO - 📤 GET /health - 200 (1.198s)
+2026-02-19 10:17:09,258 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:17:10,427 - main_integrated - INFO - 📤 GET /health - 200 (1.168s)
+2026-02-19 10:17:42,529 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:17:43,684 - main_integrated - INFO - 📤 GET /health - 200 (1.155s)
+2026-02-19 10:18:15,766 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:18:17,035 - main_integrated - INFO - 📤 GET /health - 200 (1.270s)
+2026-02-19 10:18:49,110 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:18:50,390 - main_integrated - INFO - 📤 GET /health - 200 (1.279s)
+2026-02-19 10:19:22,484 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:19:23,800 - main_integrated - INFO - 📤 GET /health - 200 (1.315s)
+2026-02-19 10:19:55,932 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:19:57,181 - main_integrated - INFO - 📤 GET /health - 200 (1.250s)
+2026-02-19 10:20:29,289 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:20:30,565 - main_integrated - INFO - 📤 GET /health - 200 (1.276s)
+2026-02-19 10:21:02,664 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:21:03,951 - main_integrated - INFO - 📤 GET /health - 200 (1.288s)
+2026-02-19 10:21:36,040 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:21:37,328 - main_integrated - INFO - 📤 GET /health - 200 (1.288s)
+2026-02-19 10:22:09,424 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:22:10,710 - main_integrated - INFO - 📤 GET /health - 200 (1.286s)
+2026-02-19 10:22:42,766 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:22:43,964 - main_integrated - INFO - 📤 GET /health - 200 (1.197s)
+2026-02-19 10:23:16,035 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:23:17,272 - main_integrated - INFO - 📤 GET /health - 200 (1.237s)
+2026-02-19 10:23:49,365 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:23:50,601 - main_integrated - INFO - 📤 GET /health - 200 (1.236s)
+2026-02-19 10:24:22,698 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:24:23,835 - main_integrated - INFO - 📤 GET /health - 200 (1.136s)
+2026-02-19 10:24:55,920 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:24:57,075 - main_integrated - INFO - 📤 GET /health - 200 (1.155s)
+2026-02-19 10:25:29,189 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:25:30,318 - main_integrated - INFO - 📤 GET /health - 200 (1.130s)
+2026-02-19 10:26:02,402 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:26:03,539 - main_integrated - INFO - 📤 GET /health - 200 (1.137s)
+2026-02-19 10:26:35,654 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:26:36,794 - main_integrated - INFO - 📤 GET /health - 200 (1.139s)
+2026-02-19 10:27:08,897 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:27:10,047 - main_integrated - INFO - 📤 GET /health - 200 (1.150s)
+2026-02-19 10:27:42,184 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:27:43,410 - main_integrated - INFO - 📤 GET /health - 200 (1.226s)
+2026-02-19 10:28:15,523 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:28:16,652 - main_integrated - INFO - 📤 GET /health - 200 (1.129s)
+2026-02-19 10:28:48,752 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:28:49,885 - main_integrated - INFO - 📤 GET /health - 200 (1.134s)
+2026-02-19 10:29:21,971 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:29:23,092 - main_integrated - INFO - 📤 GET /health - 200 (1.120s)
+2026-02-19 10:29:55,156 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:29:56,372 - main_integrated - INFO - 📤 GET /health - 200 (1.215s)
+2026-02-19 10:30:28,522 - main_integrated - INFO - 📥 GET /health from 127.0.0.1
+2026-02-19 10:30:29,716 - main_integrated - INFO - 📤 GET /health - 200 (1.194s)
+2026-02-19 10:30:42,022 - main_integrated - INFO - 🔄 Shutting down system...
+2026-02-19 10:30:42,030 - main_integrated - INFO - 💾 Saving system state...
+2026-02-19 10:30:42,031 - main_integrated - INFO - 👋 System shutdown complete
